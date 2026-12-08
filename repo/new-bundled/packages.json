@@ -1,6 +1,15 @@
 {
     "packages": {
         "wordpress/wordpress": {
+            "7.2": {
+                "name": "wordpress/wordpress",
+                "type": "wordpress-dropin",
+                "version": "7.2",
+                "dist": {
+                    "url": "https://downloads.wordpress.org/release/wordpress-7.2-new-bundled.zip",
+                    "type": "zip"
+                }
+            },
             "7.1.5": {
                 "name": "wordpress/wordpress",
                 "type": "wordpress-dropin",
